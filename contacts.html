@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+  (function() {
+    try {
+      var stored = localStorage.getItem('theme');
+      if (stored === 'dark' || stored === 'light') {
+        document.documentElement.setAttribute('data-theme', stored);
+      }
+    } catch (err) { /* localStorage unavailable — falls back to system preference */ }
+  })();
+</script>
+<title>Contact — Nishchal Verma</title>
+<meta name="description" content="Get in touch with Nishchal Verma via email, phone, or the accessible contact form.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://example.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — Nishchal Verma">
+<meta property="og:description" content="Reach out for internships, collaborations, or a conversation about DSA and web development.">
+<meta property="og:url" content="https://example.com/contact.html">
+<meta name="theme-color" content="#0B1B33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="nav-bar">
+    <nav aria-label="Primary">
+      <a href="index.html" class="logo">nishchal<span>.</span>dev</a>
+    </nav>
+    <nav aria-label="Site navigation" id="navLinks" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="nav-controls">
+      <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <line x1="12" y1="2" x2="12" y2="4"></line>
+          <line x1="12" y1="20" x2="12" y2="22"></line>
+          <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+          <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+          <line x1="2" y1="12" x2="4" y2="12"></line>
+          <line x1="20" y1="12" x2="22" y2="12"></line>
+          <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+          <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span class="sr-only">Toggle dark theme</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-heading">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1 id="page-heading">Let's talk</h1>
+      <p>Open to internships, collaborations, or just a conversation about DSA and web dev.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Contact options">
+    <div class="wrap">
+      <div class="contact-grid">
+
+        <div>
+          <p class="eyebrow" id="form-heading">Send a message</p>
+          <p class="form-note">Fields marked <span class="required-mark" aria-hidden="true">*</span><span class="sr-only">(required)</span> are required.</p>
+
+          <form id="contactForm" novalidate aria-labelledby="form-heading">
+
+            <div class="field" id="field-name">
+              <label for="name">Name<span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="name-error"
+              >
+              <p class="error-msg" id="name-error">Please enter your name.</p>
+            </div>
+
+            <div class="field" id="field-email">
+              <label for="email">Email<span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-error"
+              >
+              <p class="error-msg" id="email-error">Please enter a valid email address.</p>
+            </div>
+
+            <div class="field" id="field-subject">
+              <label for="subject">Subject<span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                autocomplete="off"
+                required
+                aria-required="true"
+                aria-describedby="subject-error"
+              >
+              <p class="error-msg" id="subject-error">Please enter a subject.</p>
+            </div>
+
+            <div class="field" id="field-message">
+              <label for="message">Message<span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                aria-required="true"
+                aria-describedby="message-error"
+              ></textarea>
+              <p class="error-msg" id="message-error">Please enter a message.</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send message</button>
+
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <p class="mailto-fallback">
+            Prefer email directly? Write to
+            <a href="mailto:vermanishchal2@gmail.com">vermanishchal2@gmail.com</a>.
+          </p>
+        </div>
+
+        <div>
+          <p class="eyebrow" id="other-contact-heading">Other ways to reach me</p>
+          <dl class="kv-list" aria-labelledby="other-contact-heading">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:vermanishchal2@gmail.com">vermanishchal2@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+919167xxxxxx">+91 9167xxxxxx</a></dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="#">add your link</a></dd>
+            </div>
+            <div>
+              <dt>LinkedIn</dt>
+              <dd><a href="#">add your link</a></dd>
+            </div>
+          </dl>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="copyright">© <span id="year"></span> Nishchal Verma</p>
+    <nav aria-label="Social links">
+      <div class="footer-social">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="mailto:vermanishchal2@gmail.com">Email</a>
+      </div>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+  (function() {
+    try {
+      var stored = localStorage.getItem('theme');
+      if (stored === 'dark' || stored === 'light') {
+        document.documentElement.setAttribute('data-theme', stored);
+      }
+    } catch (err) { /* localStorage unavailable — falls back to system preference */ }
+  })();
+</script>
+<title>Projects — Nishchal Verma</title>
+<meta name="description" content="Web development projects by Nishchal Verma, including an Instagram story clone, a recipe app, and a responsive calculator.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://example.com/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects — Nishchal Verma">
+<meta property="og:description" content="A look at what I've built: an Instagram story clone, a recipe app, and a responsive calculator.">
+<meta property="og:url" content="https://example.com/projects.html">
+<meta name="theme-color" content="#0B1B33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="nav-bar">
+    <nav aria-label="Primary">
+      <a href="index.html" class="logo">nishchal<span>.</span>dev</a>
+    </nav>
+    <nav aria-label="Site navigation" id="navLinks" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-controls">
+      <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <line x1="12" y1="2" x2="12" y2="4"></line>
+          <line x1="12" y1="20" x2="12" y2="22"></line>
+          <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+          <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+          <line x1="2" y1="12" x2="4" y2="12"></line>
+          <line x1="20" y1="12" x2="22" y2="12"></line>
+          <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+          <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span class="sr-only">Toggle dark theme</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-heading">
+    <div class="wrap">
+      <p class="eyebrow">Projects</p>
+      <h1 id="page-heading">Things I've built</h1>
+      <p>Small, complete projects — built to practice real front-end logic, not just follow a tutorial.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Project list">
+    <div class="wrap">
+      <ul class="project-list">
+
+        <li>
+          <article class="project-card" aria-labelledby="proj-1-title">
+            <p class="project-tag">Web · UI Clone</p>
+            <h2 id="proj-1-title">Instagram Story Clone</h2>
+            <p>A front-end recreation of Instagram's story viewer — built to practice DOM manipulation, timed transitions, and UI state logic. Desktop-optimized build.</p>
+            <ul class="tech-row" aria-label="Technologies used">
+              <li class="tech-chip">HTML</li>
+              <li class="tech-chip">CSS</li>
+              <li class="tech-chip">JavaScript</li>
+            </ul>
+            <a href="#" class="project-link">View code<span aria-hidden="true"> →</span><span class="sr-only"> for Instagram Story Clone</span></a>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" aria-labelledby="proj-2-title">
+            <p class="project-tag">Web · App</p>
+            <h2 id="proj-2-title">Recipe App</h2>
+            <p>A recipe browser that displays ingredients and steps in a clean, readable layout. An ongoing project — new features and recipes are still being added.</p>
+            <ul class="tech-row" aria-label="Technologies used">
+              <li class="tech-chip">HTML</li>
+              <li class="tech-chip">CSS</li>
+              <li class="tech-chip">JavaScript</li>
+            </ul>
+            <a href="#" class="project-link">View code<span aria-hidden="true"> →</span><span class="sr-only"> for Recipe App</span></a>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" aria-labelledby="proj-3-title">
+            <p class="project-tag">Web · Utility</p>
+            <h2 id="proj-3-title">Calculator</h2>
+            <p>A fully responsive calculator with full keyboard support and chained operations, built to get the small details of UI logic right.</p>
+            <ul class="tech-row" aria-label="Technologies used">
+              <li class="tech-chip">HTML</li>
+              <li class="tech-chip">CSS</li>
+              <li class="tech-chip">JavaScript</li>
+            </ul>
+            <a href="#" class="project-link">View code<span aria-hidden="true"> →</span><span class="sr-only"> for Calculator</span></a>
+          </article>
+        </li>
+
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="copyright">© <span id="year"></span> Nishchal Verma</p>
+    <nav aria-label="Social links">
+      <div class="footer-social">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="mailto:vermanishchal2@gmail.com">Email</a>
+      </div>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

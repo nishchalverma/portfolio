@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+  (function() {
+    try {
+      var stored = localStorage.getItem('theme');
+      if (stored === 'dark' || stored === 'light') {
+        document.documentElement.setAttribute('data-theme', stored);
+      }
+    } catch (err) { /* localStorage unavailable — falls back to system preference */ }
+  })();
+</script>
+<title>Nishchal Verma — B.Tech CS Student, HBTU Kanpur</title>
+<meta name="description" content="Portfolio of Nishchal Verma, a B.Tech Computer Science student at HBTU Kanpur focused on DSA with C++ and front-end web development.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://example.com/index.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nishchal Verma — Portfolio">
+<meta property="og:description" content="B.Tech Computer Science student at HBTU Kanpur. DSA with C++, web development, and problem solving.">
+<meta property="og:url" content="https://example.com/index.html">
+<meta name="theme-color" content="#0B1B33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="nav-bar">
+    <nav aria-label="Primary">
+      <a href="index.html" class="logo">nishchal<span>.</span>dev</a>
+    </nav>
+    <nav aria-label="Site navigation" id="navLinks" class="nav-links">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contacts.html">Contact</a>
+    </nav>
+    <div class="nav-controls">
+      <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <line x1="12" y1="2" x2="12" y2="4"></line>
+          <line x1="12" y1="20" x2="12" y2="22"></line>
+          <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+          <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+          <line x1="2" y1="12" x2="4" y2="12"></line>
+          <line x1="20" y1="12" x2="22" y2="12"></line>
+          <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+          <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span class="sr-only">Toggle dark theme</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="wrap hero-grid">
+      <p class="eyebrow">B.Tech · Computer Science · HBTU Kanpur</p>
+      <h1 id="hero-heading">Nishchal Verma</h1>
+      <p class="lede">I solve problems with code — currently deep in DSA with C++, and building things on the web along the way.</p>
+      <div class="hero-cta">
+        <a href="projects.html" class="btn btn-primary">View projects</a>
+        <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+      </div>
+
+      <dl class="stat-list">
+        <div>
+          <dt>Class XII</dt>
+          <dd>94.4%</dd>
+        </div>
+        <div>
+          <dt>JEE Advanced</dt>
+          <dd>Qualified</dd>
+        </div>
+        <div>
+          <dt>Core stack</dt>
+          <dd>C / C++</dd>
+        </div>
+      </dl>
+
+      <aside class="hero-panel" aria-label="Quick facts">
+        <p class="panel-label">Quick facts</p>
+        <dl>
+          <div><dt>Status</dt><dd>Open to internships</dd></div>
+          <div><dt>Based in</dt><dd>Kanpur, India</dd></div>
+          <div><dt>Focus</dt><dd>DSA · Web Dev</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="intro-heading">
+    <div class="wrap">
+      <p class="eyebrow">Quick introduction</p>
+      <h2 class="section-title" id="intro-heading">A bit about how I work</h2>
+      <p class="section-intro">
+        I'm a computer science student at HBTU Kanpur with a steady interest in how things work under the hood —
+        from data structures to the DOM. I pick things up quickly, listen carefully before jumping to conclusions,
+        and enjoy turning a broken solution into a working one. Read more on the
+        <a href="about.html">About page</a>, or see what I've built on the
+        <a href="projects.html">Projects page</a>.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="copyright">© <span id="year"></span> Nishchal Verma</p>
+    <nav aria-label="Social links">
+      <div class="footer-social">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="mailto:vermanishchal2@gmail.com">Email</a>
+      </div>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
